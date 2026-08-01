@@ -1,0 +1,36 @@
+flowchart LR
+
+Usuario([Usuario])
+Centro([Centro de Control])
+Sensores([Sistema de Sensores])
+App([Aplicación Móvil])
+Servicios([Servicios Externos])
+
+UC1((Consultar ruta óptima))
+UC2((Visualizar tráfico))
+UC3((Recibir alertas))
+UC4((Procesar datos de sensores))
+UC5((Detectar congestión))
+UC6((Gestionar semáforos))
+UC7((Consultar mapas))
+UC8((Administrar sistema))
+
+Usuario --> UC1
+Usuario --> UC2
+Usuario --> UC3
+
+App --> UC1
+App --> UC2
+App --> UC3
+
+Sensores --> UC4
+
+Centro --> UC6
+Centro --> UC8
+
+Servicios --> UC7
+
+UC4 --> UC5
+UC5 --> UC3
+UC5 --> UC6
+UC1 --> UC7

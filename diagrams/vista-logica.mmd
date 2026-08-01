@@ -1,0 +1,36 @@
+flowchart LR
+
+Usuario[Usuario]
+App[Aplicación Móvil]
+
+GT[Gestión del Tráfico]
+GS[Gestión de Semáforos]
+GR[Gestión de Rutas]
+GSE[Gestión de Sensores]
+GA[Gestión de Alertas]
+ADM[Administración del Sistema]
+
+BD[(Base de Datos)]
+
+Mapas[Servicios Externos]
+
+Usuario --> App
+
+App --> GR
+App --> GT
+App --> GA
+
+GSE --> GT
+GT --> GS
+GT --> GR
+GT --> GA
+
+GR --> Mapas
+GA --> App
+
+GT --> BD
+GS --> BD
+GR --> BD
+GSE --> BD
+GA --> BD
+ADM --> BD

@@ -1,0 +1,20 @@
+sequenceDiagram
+
+actor Usuario
+participant App as Aplicación Móvil
+participant API as API Gateway
+participant Rutas as Gestión de Rutas
+participant Trafico as Gestión de Tráfico
+participant Mapas as Servicio de Mapas
+
+Usuario->>App: Solicita una ruta
+App->>API: Envía origen y destino
+API->>Rutas: Solicita cálculo de ruta
+Rutas->>Trafico: Consulta estado del tráfico
+Trafico-->>Rutas: Información del tráfico
+Rutas->>Mapas: Consulta mapa y ubicación
+Mapas-->>Rutas: Información geográfica
+Rutas->>Rutas: Calcula la mejor ruta
+Rutas-->>API: Ruta óptima
+API-->>App: Envía resultado
+App-->>Usuario: Muestra la ruta recomendada

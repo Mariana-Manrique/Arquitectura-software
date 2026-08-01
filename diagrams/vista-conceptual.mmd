@@ -1,0 +1,48 @@
+flowchart LR
+
+subgraph Usuarios
+Conductor
+Peaton
+CentroControl[Centro de Control]
+end
+
+subgraph Sensores
+GPS
+Camaras[Cámaras]
+Velocidad[Sensores de Velocidad]
+end
+
+subgraph SistemaCentral
+Procesamiento
+GestionTrafico
+GestionRutas
+Semaforos
+Alertas
+BaseDatos[(Base de Datos)]
+end
+
+subgraph ServiciosExternos
+Mapas
+Clima
+Emergencias
+end
+
+Conductor --> SistemaCentral
+Peaton --> SistemaCentral
+CentroControl --> SistemaCentral
+
+GPS --> Procesamiento
+Camaras --> Procesamiento
+Velocidad --> Procesamiento
+
+Procesamiento --> GestionTrafico
+GestionTrafico --> GestionRutas
+GestionTrafico --> Semaforos
+GestionTrafico --> Alertas
+
+GestionRutas --> Mapas
+Alertas --> Emergencias
+
+SistemaCentral --> BaseDatos
+
+Clima --> SistemaCentral

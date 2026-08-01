@@ -1,0 +1,7 @@
+# Introducción
+
+En los últimos años, el crecimiento de las ciudades y el aumento de vehículos han hecho que la movilidad urbana sea un reto importante. Problemas como los trancones, los largos tiempos de desplazamiento y los accidentes de tránsito afectan tanto a conductores como a peatones. Por esta razón, han surgido los Sistemas Inteligentes de Movilidad Urbana, que utilizan tecnología para mejorar la circulación, optimizar las rutas y facilitar la toma de decisiones en tiempo real.
+
+En este trabajo se propone el diseño de la arquitectura de un Sistema Inteligente de Movilidad Urbana, aplicando los conceptos vistos en la asignatura de Arquitectura de Software. Para ello, se identifican los requisitos del sistema, los actores que interactúan con él, las principales funciones que debe realizar y algunas restricciones que se deben tener en cuenta para su funcionamiento.
+
+Además, se elaboran diferentes diagramas que permiten representar la estructura y el comportamiento del sistema desde distintos puntos de vista, facilitando su comprensión. Finalmente, se presenta un análisis sobre la importancia de utilizar varias vistas arquitectónicas para obtener una visión más completa del sistema y entender cómo se relacionan sus diferentes componentes.
